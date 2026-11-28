@@ -1,6 +1,6 @@
-import { register, page, go, toast } from '../core/router.js?v=6';
-import { sb, q, S, errMsg } from '../core/supabase.js?v=6';
-import { esc } from '../core/format.js?v=6';
+import { register, page, go, toast } from '../core/router.js?v=7';
+import { sb, q, S, errMsg } from '../core/supabase.js?v=7';
+import { esc } from '../core/format.js?v=7';
 
 export async function formatlar(vid) {
   if (vid) return formatDetail(vid);

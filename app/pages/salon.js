@@ -1,5 +1,5 @@
-import { register, page, go, toast } from '../core/router.js?v=6';
-import { sb, q, S, loadContext, errMsg } from '../core/supabase.js?v=6';
+import { register, page, go, toast } from '../core/router.js?v=7';
+import { sb, q, S, loadContext, errMsg } from '../core/supabase.js?v=7';
 
 export async function salon() {
   page('', '<div class="auth"><div class="card" style="width:min(520px,100%)"><div class="k">Başlangıç</div><h2>Salonunuza katılın</h2>'
