@@ -1,6 +1,6 @@
 {
-  "name": "Hybridlab — Hibrit Yarış Performans Laboratuvarı",
-  "short_name": "Hybridlab",
+  "name": "Hybrid Training — İstasyon, tahmin, simülasyon",
+  "short_name": "Hybrid Training",
   "lang": "tr",
   "start_url": "./#/pano",
   "scope": "./",
@@ -8,6 +8,6 @@
   "background_color": "#000000",
   "theme_color": "#000000",
   "icons": [
-    { "src": "icon.svg?v=6", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+    { "src": "icon.svg?v=7", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
   ]
 }

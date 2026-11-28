@@ -1,4 +1,4 @@
-/* Hybridlab — HYROX-benzeri siyah + sarı/altın tema */
+/* Hybrid Training — HYROX-benzeri siyah + sarı/altın tema */
 :root{
   --bg:#000000;
   --panel:#111111;
@@ -47,7 +47,13 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;p
 .mut{color:var(--mut)}.small{font-size:13px}.mono{font-variant-numeric:tabular-nums;font-feature-settings:"tnum"}
 .empty{padding:28px;text-align:center;color:var(--mut)}
 .auth{min-height:100vh;display:grid;place-items:center;padding:20px}.auth .card{width:min(420px,100%);padding:26px}
+.auth-stack{display:flex;flex-direction:column;align-items:center;gap:18px;width:min(520px,100%)}
+.land{text-align:center;width:100%;padding:8px 4px 0}
+.land h1{font-size:clamp(22px,4.5vw,30px);margin:14px 0 8px;line-height:1.25;letter-spacing:.01em}
+.land .cta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
 .tabs{display:flex;gap:6px;margin-bottom:14px}.tabs button{flex:1}
+.check{list-style:none;padding:0;margin:8px 0 14px}.check li{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);color:var(--mut);font-weight:600}
+.check li.ok{color:var(--ok)}.check li span{width:1.2em;text-align:center;flex:none}
 /* Kronometre */
 .timer-head{position:sticky;top:0;z-index:5;background:rgba(0,0,0,.92);backdrop-filter:blur(10px);padding:10px 0 12px;margin:-6px 0 12px;border-bottom:1px solid var(--line)}
 .clock{font-size:clamp(34px,7vw,56px);font-weight:800;letter-spacing:.02em}
