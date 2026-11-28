@@ -1,6 +1,6 @@
-import { register, page, toast } from '../core/router.js?v=6';
-import { sb, q, S, isStaff, canRecord, publishedVersions, errMsg } from '../core/supabase.js?v=6';
-import { esc, ms2, parseTime, uuid, buildPlan, refLabel } from '../core/format.js?v=6';
+import { register, page, toast } from '../core/router.js?v=7';
+import { sb, q, S, isStaff, canRecord, publishedVersions, errMsg } from '../core/supabase.js?v=7';
+import { esc, ms2, parseTime, uuid, buildPlan, refLabel } from '../core/format.js?v=7';
 
 export async function sporcu(id) {
   const a = await q(sb.from('athletes').select('*').eq('id', id).single());
