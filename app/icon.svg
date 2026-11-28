@@ -1,1 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#000000"/><rect x="24" y="24" width="464" height="464" rx="96" fill="none" stroke="#ffe500" stroke-width="10" opacity=".55"/><path d="M150 360 L220 152 L292 300 L330 220 L372 360" fill="none" stroke="#fff200" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/><circle cx="372" cy="152" r="26" fill="#fff200"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Hybridlab">
+  <!-- Original Hybridlab HL wordmark: gold on black. Not affiliated with HYROX. -->
+  <rect width="512" height="512" fill="#000000"/>
+  <g fill="#ffe500">
+    <!-- H -->
+    <rect x="88" y="118" width="58" height="276"/>
+    <rect x="210" y="118" width="58" height="276"/>
+    <rect x="146" y="230" width="122" height="52"/>
+    <!-- L -->
+    <rect x="310" y="118" width="58" height="276"/>
+    <rect x="310" y="342" width="114" height="52"/>
+  </g>
+</svg>
