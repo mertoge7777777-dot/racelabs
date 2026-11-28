@@ -1,8 +1,8 @@
 // Hash yönlendirme ve sayfa kabuğu. Sayfalar register() ile bağlanır.
-import { APP_NAME } from '../config.js';
-import { S, sb, isStaff, loadContext, errMsg } from './supabase.js';
-import { esc, roleTr } from './format.js';
-import { renderNet } from './queue.js';
+import { APP_NAME } from '../config.js?v=5';
+import { S, sb, isStaff, loadContext, errMsg } from './supabase.js?v=5';
+import { esc, roleTr } from './format.js?v=5';
+import { renderNet } from './queue.js?v=5';
 
 const $app = document.getElementById('app');
 const routes = {};

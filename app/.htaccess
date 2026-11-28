@@ -1,0 +1,9 @@
+# Prevent long-lived browser/CDN caching of app shell assets on Hostinger.
+# Without this, public max-age≈604800 can keep stale RACELAB JS after Hybridlab deploys.
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html?|js|css|webmanifest)$">
+    Header set Cache-Control "no-cache, must-revalidate"
+    Header unset ETag
+  </FilesMatch>
+</IfModule>
+FileETag None
