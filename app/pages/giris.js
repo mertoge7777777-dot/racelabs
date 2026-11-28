@@ -1,8 +1,8 @@
-import { register, page, go, toast } from '../core/router.js?v=5';
-import { sb, q, loadContext, errMsg } from '../core/supabase.js?v=5';
+import { register, page, go, toast } from '../core/router.js?v=6';
+import { sb, q, loadContext, errMsg } from '../core/supabase.js?v=6';
 
 export async function giris() {
-  page('', '<div class="auth"><div class="card"><div class="brand" style="justify-content:center"><img src="icon.svg" alt=""><span>HYBRID<b>LAB</b></span></div>'
+  page('', '<div class="auth"><div class="card"><div class="brand" style="justify-content:center"><img src="icon.svg?v=6" alt=""><span>HYBRID<b>LAB</b></span></div>'
     + '<p class="mut small" style="text-align:center;margin-top:-6px">Hibrit yarış performans laboratuvarı</p>'
     + '<div class="tabs"><button class="btn s p" id="t1">Giriş</button><button class="btn s" id="t2">Hesap oluştur</button></div>'
     + '<form id="af"><div class="f"><label for="em">E-posta</label><input id="em" type="email" autocomplete="email" required></div>'

@@ -1,7 +1,7 @@
-import { register, page, go, toast } from '../core/router.js?v=5';
-import { KVKK_VERSION } from '../config.js?v=5';
-import { sb, q, S, loadContext, errMsg } from '../core/supabase.js?v=5';
-import { esc } from '../core/format.js?v=5';
+import { register, page, go, toast } from '../core/router.js?v=6';
+import { KVKK_VERSION } from '../config.js?v=6';
+import { sb, q, S, loadContext, errMsg } from '../core/supabase.js?v=6';
+import { esc } from '../core/format.js?v=6';
 
 export async function onay() {
   page('', '<div class="auth"><div class="card" style="width:min(560px,100%)"><div class="k">KVKK</div><h2>Kişisel verilerin işlenmesi</h2>'

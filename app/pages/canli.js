@@ -1,7 +1,7 @@
-import { register, page, toast } from '../core/router.js?v=5';
-import { sb, q, S, canRecord, now, syncClock } from '../core/supabase.js?v=5';
-import { esc, ms2, uuid, statusTr, kindTr, buildPlan, refLabel } from '../core/format.js?v=5';
-import { queue, enqueue } from '../core/queue.js?v=5';
+import { register, page, toast } from '../core/router.js?v=6';
+import { sb, q, S, canRecord, now, syncClock } from '../core/supabase.js?v=6';
+import { esc, ms2, uuid, statusTr, kindTr, buildPlan, refLabel } from '../core/format.js?v=6';
+import { queue, enqueue } from '../core/queue.js?v=6';
 
 export async function canli(sid) {
   const s = await q(sb.from('sessions').select('*, race_config_versions(payload)').eq('id', sid).single());

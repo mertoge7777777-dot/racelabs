@@ -1,5 +1,5 @@
 // Supabase istemcisi (yalnız publishable/anon anahtar). service_role buraya girmez.
-import { SUPABASE_URL, SUPABASE_KEY, KVKK_VERSION } from '../config.js?v=5';
+import { SUPABASE_URL, SUPABASE_KEY, KVKK_VERSION } from '../config.js?v=6';
 
 const { createClient } = window.supabase; // vendor/supabase-2.45.4.js (MIT), CDN bağımlılığı yok
 
