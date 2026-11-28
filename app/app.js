@@ -1,4 +1,4 @@
-// RaceLab — hibrit yarış (HYROX biçimli) performans uygulaması. FAZ 1 + Simülasyon Günü.
+// Hybridlab — hibrit yarış (HYROX biçimli) performans uygulaması. FAZ 1 + Simülasyon Günü.
 // Bağımlılık: supabase-js 2.45.4 (uygulamaya gömülü, MIT). Tüm yetki veritabanında (RLS) uygulanır.
 // Modüller: core/supabase.js, core/router.js, core/queue.js, core/format.js, pages/*.js.
 import { sb, S, loadContext } from './core/supabase.js';
