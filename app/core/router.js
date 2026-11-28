@@ -1,8 +1,8 @@
 // Hash yönlendirme ve sayfa kabuğu. Sayfalar register() ile bağlanır.
-import { APP_NAME } from '../config.js?v=6';
-import { S, sb, isStaff, loadContext, errMsg } from './supabase.js?v=6';
-import { esc, roleTr } from './format.js?v=6';
-import { renderNet } from './queue.js?v=6';
+import { APP_NAME } from '../config.js?v=7';
+import { S, sb, isStaff, loadContext, errMsg } from './supabase.js?v=7';
+import { esc, roleTr } from './format.js?v=7';
+import { renderNet } from './queue.js?v=7';
 
 const $app = document.getElementById('app');
 const routes = {};
@@ -43,7 +43,7 @@ export function page(title, body, opts = {}) {
   if (!S.user || opts.bare) { $app.innerHTML = body; return; }
   const nav = navItems();
   const orgSel = S.orgs.length > 1 ? '<select id="orgsel" aria-label="Salon seç">' + S.orgs.map((o) => '<option value="' + o.id + '"' + (S.org && o.id === S.org.id ? ' selected' : '') + '>' + esc(o.name) + '</option>').join('') + '</select>' : '';
-  $app.innerHTML = '<div class="shell"><aside class="side"><div class="brand"><img src="icon.svg?v=6" alt=""><span>HYBRID<b>LAB</b></span></div><nav class="nav">'
+  $app.innerHTML = '<div class="shell"><aside class="side"><div class="brand"><img src="icon.svg?v=7" alt=""><span>HYBRID <b>TRAINING</b></span></div><nav class="nav">'
     + nav.map(([k, l]) => '<a href="#/' + k + '" class="' + (cur === k ? 'on' : '') + '">' + svg(ICON[k] ? k : 'profil') + l + '</a>').join('')
     + '</nav><div class="who">' + esc(S.org ? S.org.name : '') + '<br><span class="tag o">' + esc(roleTr[S.role] || '') + '</span>' + (orgSel ? '<div style="margin-top:8px">' + orgSel + '</div>' : '') + '</div></aside>'
     + '<main class="main"><div id="net" class="netbad" hidden></div><div class="top"><div><div class="k">' + esc(S.org ? S.org.name : APP_NAME) + '</div><h1>' + esc(title) + '</h1></div><div class="row">' + (opts.actions || '') + '</div></div>' + body + '</main>'

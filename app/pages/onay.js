@@ -1,11 +1,11 @@
-import { register, page, go, toast } from '../core/router.js?v=6';
-import { KVKK_VERSION } from '../config.js?v=6';
-import { sb, q, S, loadContext, errMsg } from '../core/supabase.js?v=6';
-import { esc } from '../core/format.js?v=6';
+import { register, page, go, toast } from '../core/router.js?v=7';
+import { KVKK_VERSION } from '../config.js?v=7';
+import { sb, q, S, loadContext, errMsg } from '../core/supabase.js?v=7';
+import { esc } from '../core/format.js?v=7';
 
 export async function onay() {
   page('', '<div class="auth"><div class="card" style="width:min(560px,100%)"><div class="k">KVKK</div><h2>Kişisel verilerin işlenmesi</h2>'
-    + '<p class="small">Hybridlab; antrenman, test ve yarış simülasyonu sonuçlarınızı (süreler, nabız, yük, beden ölçüleri) salonunuzun antrenörlerinin performansınızı takip etmesi ve size program önerebilmesi için işler. Video saklanmaz. Verileriniz AB (Frankfurt) bölgesindeki sunucularda tutulur. Verilerinizin silinmesini veya dışa aktarılmasını salonunuzdan isteyebilirsiniz.</p>'
+    + '<p class="small">Hybrid Training; antrenman, test ve yarış simülasyonu sonuçlarınızı (süreler, nabız, yük, beden ölçüleri) salonunuzun antrenörlerinin performansınızı takip etmesi ve size program önerebilmesi için işler. Video saklanmaz. Verileriniz AB (Frankfurt) bölgesindeki sunucularda tutulur. Verilerinizin silinmesini veya dışa aktarılmasını salonunuzdan isteyebilirsiniz.</p>'
     + '<p class="note">Bu metin taslaktır; yayından önce hukuk danışmanı tarafından onaylanmalıdır (sürüm ' + esc(KVKK_VERSION) + ').</p>'
     + '<label class="row" style="margin:12px 0;color:var(--tx)"><input type="checkbox" id="c1" style="width:22px;min-height:22px"> Aydınlatma metnini okudum.</label>'
     + '<label class="row" style="margin:12px 0;color:var(--tx)"><input type="checkbox" id="c2" style="width:22px;min-height:22px"> Sağlık ve performans verilerimin bu amaçla işlenmesine açık rıza veriyorum.</label>'
