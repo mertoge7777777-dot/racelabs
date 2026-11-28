@@ -1,5 +1,5 @@
-import { register, page, go } from '../core/router.js?v=5';
-import { sb, q, S } from '../core/supabase.js?v=5';
+import { register, page, go } from '../core/router.js?v=6';
+import { sb, q, S } from '../core/supabase.js?v=6';
 
 export async function profil() {
   const me = (await q(sb.from('athletes').select('id').eq('org_id', S.org.id).eq('user_id', S.user.id)))[0];
