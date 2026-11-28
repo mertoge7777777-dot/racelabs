@@ -1,6 +1,6 @@
-import { register, page, go, toast } from '../core/router.js';
-import { sb, q, S, isStaff, athletesOnly, publishedVersions, errMsg } from '../core/supabase.js';
-import { esc, kindTr, statusTr } from '../core/format.js';
+import { register, page, go, toast } from '../core/router.js?v=5';
+import { sb, q, S, isStaff, athletesOnly, publishedVersions, errMsg } from '../core/supabase.js?v=5';
+import { esc, kindTr, statusTr } from '../core/format.js?v=5';
 
 export async function oturumlar(sub) {
   if (sub === 'yeni') return newSession();

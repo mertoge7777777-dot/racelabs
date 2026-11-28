@@ -1,5 +1,5 @@
-import { register, page, go, toast } from '../core/router.js';
-import { sb, q, loadContext, errMsg } from '../core/supabase.js';
+import { register, page, go, toast } from '../core/router.js?v=5';
+import { sb, q, loadContext, errMsg } from '../core/supabase.js?v=5';
 
 export async function giris() {
   page('', '<div class="auth"><div class="card"><div class="brand" style="justify-content:center"><img src="icon.svg" alt=""><span>HYBRID<b>LAB</b></span></div>'

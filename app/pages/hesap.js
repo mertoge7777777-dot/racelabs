@@ -1,7 +1,7 @@
-import { register, page, go, toast } from '../core/router.js';
-import { sb, S } from '../core/supabase.js';
-import { esc, ms2, roleTr } from '../core/format.js';
-import { queue, FKEY, QUEUE_STALE_MS, queueAgeSummary, formatQueueAge, clearStaleQueue } from '../core/queue.js';
+import { register, page, go, toast } from '../core/router.js?v=5';
+import { sb, S } from '../core/supabase.js?v=5';
+import { esc, ms2, roleTr } from '../core/format.js?v=5';
+import { queue, FKEY, QUEUE_STALE_MS, queueAgeSummary, formatQueueAge, clearStaleQueue } from '../core/queue.js?v=5';
 
 export async function hesap() {
   const failed = queue.get(FKEY);
