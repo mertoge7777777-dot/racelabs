@@ -1,7 +1,7 @@
-import { register, page, go, toast } from '../core/router.js?v=7';
-import { sb, S } from '../core/supabase.js?v=7';
-import { esc, ms2, roleTr } from '../core/format.js?v=7';
-import { queue, FKEY, QUEUE_STALE_MS, queueAgeSummary, formatQueueAge, clearStaleQueue } from '../core/queue.js?v=7';
+import { register, page, toast, logout } from '../core/router.js?v=8';
+import { S } from '../core/supabase.js?v=8';
+import { esc, ms2, roleTr } from '../core/format.js?v=8';
+import { queue, FKEY, QUEUE_STALE_MS, queueAgeSummary, formatQueueAge, clearStaleQueue } from '../core/queue.js?v=8';
 
 export async function hesap() {
   const failed = queue.get(FKEY);
@@ -35,11 +35,6 @@ export async function hesap() {
     toast(n ? (n + ' sıkışmış kayıt temizlendi.') : 'Temizlenecek sıkışmış kayıt yok.');
     hesap();
   };
-  document.getElementById('lo').onclick = async () => {
-    const n = queue.get().length;
-    if (n && !confirm(n + ' kayıt henüz sunucuya gönderilmedi. Çıkış yaparsanız bu telefondan silinecek. Yine de çıkılsın mı?')) return;
-    try { Object.keys(localStorage).filter((k) => k.indexOf('rl_') === 0).forEach((k) => localStorage.removeItem(k)); } catch (e) {}
-    await sb.auth.signOut(); S.user = null; go('giris');
-  };
+  document.getElementById('lo').onclick = logout;
 }
 register('hesap', hesap);

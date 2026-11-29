@@ -1,7 +1,7 @@
 // Çevrimdışı kronometre kuyruğu (rl_queue_v1). Sıra bozulmaz: retry gelince döngü durur.
-import { sb, errMsg } from './supabase.js?v=7';
-import { uuid } from './format.js?v=7';
-import { toast } from './router.js?v=7';
+import { sb, errMsg } from './supabase.js?v=8';
+import { uuid } from './format.js?v=8';
+import { toast } from './router.js?v=8';
 
 export const QKEY = 'rl_queue_v1', FKEY = 'rl_failed_v1';
 /** Sürekli retry riski: bu süreden eski kuyruk kayıtları Hesap'ta uyarı + manuel temizleme alır. */
