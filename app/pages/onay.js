@@ -1,7 +1,7 @@
-import { register, page, go, toast } from '../core/router.js?v=7';
-import { KVKK_VERSION } from '../config.js?v=7';
-import { sb, q, S, loadContext, errMsg } from '../core/supabase.js?v=7';
-import { esc } from '../core/format.js?v=7';
+import { register, page, go, toast, logout } from '../core/router.js?v=8';
+import { KVKK_VERSION } from '../config.js?v=8';
+import { sb, q, S, loadContext, errMsg } from '../core/supabase.js?v=8';
+import { esc } from '../core/format.js?v=8';
 
 export async function onay() {
   page('', '<div class="auth"><div class="card" style="width:min(560px,100%)"><div class="k">KVKK</div><h2>Kişisel verilerin işlenmesi</h2>'
@@ -13,6 +13,6 @@ export async function onay() {
   const c1 = document.getElementById('c1'), c2 = document.getElementById('c2'), cb = document.getElementById('cb');
   const upd = () => (cb.disabled = !(c1.checked && c2.checked)); c1.onchange = upd; c2.onchange = upd;
   cb.onclick = async () => { try { await q(sb.from('consents').insert([{ kind: 'kvkk_aydinlatma', text_version: KVKK_VERSION }, { kind: 'kvkk_acik_riza_saglik', text_version: KVKK_VERSION }])); await loadContext(); go(S.org ? 'pano' : 'salon'); } catch (e) { toast(errMsg(e), true); } };
-  document.getElementById('lo').onclick = async (ev) => { ev.preventDefault(); await sb.auth.signOut(); S.user = null; go('giris'); };
+  document.getElementById('lo').onclick = logout;
 }
 register('onay', onay);

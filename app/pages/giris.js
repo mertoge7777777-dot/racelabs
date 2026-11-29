@@ -1,10 +1,10 @@
-import { register, page, go, toast } from '../core/router.js?v=7';
-import { sb, q, loadContext, errMsg } from '../core/supabase.js?v=7';
+import { register, page, go, toast } from '../core/router.js?v=8';
+import { sb, q, loadContext, errMsg } from '../core/supabase.js?v=8';
 
 export async function giris() {
   page('', '<div class="auth"><div class="auth-stack">'
     + '<div class="land">'
-    + '<div class="brand" style="justify-content:center"><img src="icon.svg?v=7" alt=""><span>HYBRID <b>TRAINING</b></span></div>'
+    + '<div class="brand" style="justify-content:center"><img src="icon.svg?v=8" alt=""><span>HYBRID <b>TRAINING</b></span></div>'
     + '<h1>İstasyon ve koşuyu kaydet, yarış tahminini gör</h1>'
     + '<p class="mut">Salonda simülasyon günü koş — HYROX tarzı performans takibi, tek yerde.</p>'
     + '<div class="cta"><button type="button" class="btn p" id="cta-try">Ücretsiz dene</button><button type="button" class="btn" id="cta-gym">Salon aç</button></div>'

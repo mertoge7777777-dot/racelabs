@@ -1,6 +1,6 @@
-import { register, page } from '../core/router.js?v=7';
-import { sb, q, S, isStaff } from '../core/supabase.js?v=7';
-import { esc, kindTr, statusTr, refLabel } from '../core/format.js?v=7';
+import { register, page } from '../core/router.js?v=8';
+import { sb, q, S, isStaff } from '../core/supabase.js?v=8';
+import { esc, kindTr, statusTr, refLabel } from '../core/format.js?v=8';
 
 export async function pano() {
   const sessions = await q(sb.from('sessions').select('id, title, kind, status, created_at').eq('org_id', S.org.id).order('created_at', { ascending: false }).limit(6));
